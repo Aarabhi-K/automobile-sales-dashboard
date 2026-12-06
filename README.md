@@ -8,7 +8,26 @@ The dashboard provides insights into sales trends, vehicle preferences, regional
 
 ## Interactive Dashboard
 
-[View Tableau Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/CarSalesDashboard_17107166896220/Dashboard1)
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/CarSalesDashboard_17107166896220/Dashboard1)
+
+## Dataset Overview
+
+The dataset contains automobile sales transactions, customer characteristics, and vehicle information.
+
+- Total Records: 23,906
+- Total Fields: 16
+- Original Data Format: Microsoft Excel
+- Exported Data Format: CSV
+
+The dataset includes information related to:
+
+- Car ID
+- Sales Date
+- Customer Demographics
+- Annual Income
+- Vehicle Characteristics
+- Selling Price
+- Dealer Region
 
 ## Business Objectives
 
@@ -18,39 +37,89 @@ The dashboard provides insights into sales trends, vehicle preferences, regional
 - Identify popular vehicle body styles and colors.
 - Compare sales performance across regions.
 - Evaluate company-level sales performance.
-- Support business planning and strategic decision-making.
+- Support business planning and decision-making.
 
 ## Key Performance Indicators (KPIs)
 
-- Year-to-Date (YTD) Sales
-- Average Selling Price
-- Total Cars Sold
+- Year-to-Date (YTD) Total Sales
+- YTD Average Selling Price
+- YTD Total Cars Sold
 - Year-over-Year (YoY) Growth
 
 ## Dashboard Features
 
-- Year-to-date sales trends
-- Sales by vehicle body style
-- Sales by vehicle color
-- Regional sales analysis
-- Company-level sales performance
+- YTD weekly sales trends
+- Total sales by vehicle body style
+- Total sales by vehicle color
+- Cars sold by dealer region
+- Company-wise sales performance
 - Interactive data visualizations
+
+## Analytical Methodology
+
+### 1. Data Preparation
+
+- Connect the automobile sales dataset to Tableau.
+- Review data structure and field types.
+- Prepare dimensions and measures for analysis.
+
+### 2. KPI Development
+
+- Calculate year-to-date sales metrics.
+- Calculate average selling price.
+- Measure sales volume.
+- Compare year-over-year performance.
+
+### 3. Exploratory Data Analysis
+
+- Analyze weekly sales trends.
+- Compare vehicle categories.
+- Evaluate geographic sales performance.
+- Explore company-level performance.
+
+### 4. Dashboard Development
+
+- Develop interactive visualizations.
+- Organize KPIs and charts.
+- Combine analytical worksheets into a dashboard.
+- Publish the dashboard to Tableau Public.
 
 ## Tools & Technologies
 
 - Tableau
 - Tableau Public
+- Microsoft Excel
+- CSV
 
 ## Technical Skills Demonstrated
 
 - Data Connectivity
-- Data Analysis
-- Date-Based Analysis
+- Data Preparation
+- Exploratory Data Analysis
+- Calculated Fields
 - KPI Development
-- Sales Trend Analysis
+- Time-Series Analysis
+- Year-over-Year Analysis
+- Geographic Analysis
 - Business Intelligence
-- Interactive Dashboard Development
 - Data Visualization
+- Interactive Dashboard Development
+
+## Repository Contents
+
+| File | Description |
+| --- | --- |
+| Automobile Sales Dashboard.twbx | Packaged Tableau workbook |
+| Car Sales Data.csv | Exported automobile sales dataset |
+| README.md | Project documentation |
+
+## How to Explore the Project
+
+1. Download the Tableau packaged workbook.
+2. Open the workbook using Tableau Desktop or Tableau Public.
+3. Explore the worksheets, calculated fields, and dashboard.
+
+Alternatively, access the interactive dashboard directly through Tableau Public.
 
 ## Business Applications
 
@@ -60,7 +129,8 @@ The dashboard supports business teams in:
 - Understanding customer preferences
 - Identifying regional growth opportunities
 - Evaluating vehicle demand
-- Supporting inventory and sales planning
+- Supporting inventory planning
+- Improving sales strategies
 
 ## Project Links
 
